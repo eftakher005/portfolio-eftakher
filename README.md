@@ -23,7 +23,7 @@ The admin page must be served by the FastAPI app (`uvicorn server:app`), not a s
 The contact form opens the visitor's default email app with a prefilled draft addressed to `aicourse005@gmail.com`. The visitor must press Send in that app. No SMTP credentials or email backend are needed for the form.
 
 ## Data
-SQLite database: `portfolio.db`; uploads: `uploads/`. Back these up. Set a strong `ADMIN_PASSWORD` and HTTPS in production. Do not expose the default password or commit private uploads/database to public GitHub. The starter uses shared-password authentication; use stronger authentication and rate limiting for production.
+SQLite database: `portfolio.db`; uploads: `uploads/`. Back these up separately; they are intentionally excluded from Git because they may contain private data. The local resume PDF and unlicensed font file are also excluded. Set a strong `ADMIN_PASSWORD` and HTTPS in production. Do not expose the default password or commit private uploads/database to public GitHub. The starter uses shared-password authentication; use stronger authentication and rate limiting for production.
 
 ## Font
 Your reference image names the typeface “Elgati Regular” but is only a specimen image, not a font file. The site loads `assets/Elgati-Regular.woff2` if you add a licensed font file. Until then it uses Bodoni Moda / Cormorant Garamond as close fallbacks.

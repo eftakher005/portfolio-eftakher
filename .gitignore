@@ -3,6 +3,12 @@ __pycache__/
 *.pyc
 .env
 portfolio.db
-uploads/**
+uploads/*
+!uploads/projects/
+!uploads/resume/
+uploads/projects/*
+uploads/resume/*
 !uploads/projects/.gitkeep
 !uploads/resume/.gitkeep
+assets/Eftakher_Rasul_Resume.pdf
+assets/Elgati-Regular.otf
