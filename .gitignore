@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+portfolio.db
+uploads/**
+!uploads/projects/.gitkeep
+!uploads/resume/.gitkeep
